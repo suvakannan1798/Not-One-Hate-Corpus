@@ -1,0 +1,7 @@
+kmeans_cluster,NEGATIVE,NEUTRAL,POSITIVE,n,negative_pct,neutral_pct,positive_pct,dominant_topic,top_tfidf_terms,representative_comment_ids
+0,1943,637,1334,3914,49.642309657639245,16.27491057741441,34.082779764946345,PERSONAL_LIFE,"bi, just, they, and, it, like, the, to, attention, is, for, greedy","[13929, 28929, 11536, 24276, 2891]"
+1,1547,1151,1364,4062,38.084687346134906,28.335795174790743,33.57951747907435,SOCIETY_AND_RIGHTS,"trans, and, the, it, to, they, just, is, in, my, not, that","[8457, 22486, 29310, 10457, 2006]"
+2,4258,165,780,5203,81.83740149913511,3.171247357293869,14.991351143571016,SOCIETY_AND_RIGHTS,"they, to, just, are, it, like, and, the, these, their, re, you","[2677, 21996, 18894, 2527, 27622]"
+3,861,3224,3710,7795,11.04554201411161,41.359846055163565,47.594611930724824,CULTURE_AND_COMMUNITY,"the, and, my, it, to, was, at, in, is, out, her, me","[19628, 8684, 7695, 7376, 14276]"
+4,69,2214,1088,3371,2.046870364876891,65.67784040344111,32.275289231681995,SOCIETY_AND_RIGHTS,"the, and, my, to, it, is, for, ppl, in, if, on, or","[21078, 18176, 14200, 13554, 27929]"
+5,5544,510,1205,7259,76.374156219865,7.02576112412178,16.600082656013225,SOCIETY_AND_RIGHTS,"they, the, to, it, and, just, their, like, gay, people, are, is","[13527, 250, 29994, 10580, 29801]"

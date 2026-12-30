@@ -1,0 +1,7 @@
+model,target,auc
+VADER compound,NEGATIVE vs rest,0.6391938771232203
+VADER compound,POSITIVE vs rest,0.5845249715011807
+TextBlob polarity,NEGATIVE vs rest,0.6677447013149362
+TextBlob polarity,POSITIVE vs rest,0.5966572207833829
+RoBERTa polarity,NEGATIVE vs rest,0.8767980755092808
+RoBERTa polarity,POSITIVE vs rest,0.6870537693338464

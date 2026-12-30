@@ -1,0 +1,11 @@
+check,result
+validity->validity_group deterministic (1:1 mapping per validity),True
+Records with a comment-type label (>=95% pure for another group) that conflicts with validity_group,0
+Records combining comment-type labels dominant in different groups,0
+Same label repeated within a target cell,0
+Same label repeated within a comment_type cell,0
+Target combos differing only by label order (raw vs order-normalised),38 raw vs 23 normalised
+Comment-type combos differing only by label order (raw vs order-normalised),508 raw vs 185 normalised
+Target = NONE (no specified target),18
+Target includes UNCLEAR_TARGET plus another category,0
+HATE/OFFENSIVE/SUPPORTIVE/COUNTER_SPEECH comments with NONE target,18

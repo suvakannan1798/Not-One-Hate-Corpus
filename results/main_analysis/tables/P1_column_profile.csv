@@ -1,0 +1,8 @@
+column,pandas_dtype,python_types,role,kind,non_null,missing,missing_pct,unique,example
+comment_id,int64,int:31604,"Identifier (integer, 1..N)",identifier,31604,0,0.0,31604,1
+comment,str,str:31604,Primary text column (free-text comment),text,31604,0,0.0,31604,"my bi friend has always said ""bi erasure"" is the real villai"
+validity,str,str:31604,Detailed 5-class annotation (HATE / OFFENSIVE / NEUTRAL / SUPPORTIVE / COUNTER_SPEECH),categorical,31604,0,0.0,5,COUNTER_SPEECH
+validity_group,str,str:31604,Aggregated 3-class sentiment label (NEGATIVE / NEUTRAL / POSITIVE) — primary sentiment column,categorical,31604,0,0.0,3,POSITIVE
+target_category,str,str:31604,"Multi-label target (SOGIESC group) — ""|""-delimited, may be NONE",categorical (multi-label),31604,0,0.0,38,BISEXUAL
+topic_type,str,str:31604,Single-label discussion topic,categorical,31604,0,0.0,3,CULTURE_AND_COMMUNITY
+comment_type,str,str:31604,"Multi-label comment characteristic — ""|""-delimited",categorical (multi-label),31604,0,0.0,508,CHALLENGE_REBUT

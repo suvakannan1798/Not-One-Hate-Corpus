@@ -1,0 +1,5 @@
+index,VADER compound,TextBlob polarity,RoBERTa polarity,TextBlob subjectivity
+VADER compound,1.0,0.5266,0.4976,-0.1183
+TextBlob polarity,0.5266,1.0,0.498,-0.1649
+RoBERTa polarity,0.4976,0.498,1.0,-0.2822
+TextBlob subjectivity,-0.1183,-0.1649,-0.2822,1.0

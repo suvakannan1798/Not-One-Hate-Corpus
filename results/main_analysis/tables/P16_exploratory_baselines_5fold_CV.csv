@@ -1,0 +1,7 @@
+features_model,target,accuracy,macro_f1
+MiniLM embeddings + LogisticRegression,sentiment_group,0.8590684723452727,0.8450237864941338
+MiniLM embeddings + LogisticRegression,validity,0.8545437286419441,0.6520574665786789
+MiniLM embeddings + LogisticRegression,topic_type,0.7763257815466397,0.7706863306149637
+TF-IDF (1-2gram) + LinearSVC,sentiment_group,0.9287115554993038,0.9223125149521479
+TF-IDF (1-2gram) + LinearSVC,validity,0.9229844323503354,0.7226011771638668
+TF-IDF (1-2gram) + LinearSVC,topic_type,0.8034426022022528,0.7978866344000904

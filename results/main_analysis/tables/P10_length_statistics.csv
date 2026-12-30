@@ -1,0 +1,24 @@
+statistic,value
+Total comments,31604.0
+Total words,1257298.0
+Total characters,6734055.0
+Mean words,39.78287558536894
+Median words,37.0
+SD words,20.040305313273787
+Variance words,401.6138370492296
+Min words,3.0
+Max words,197.0
+P10 words,18.0
+P25 words,26.0
+P50 words,37.0
+P75 words,48.0
+P90 words,63.0
+P95 words,74.0
+IQR words,22.0
+Mean characters,213.07603467915453
+Median characters,197.0
+SD characters,109.2866347322942
+Mean sentences,3.2131375775218327
+Median sentences,3.0
+Words per sentence (total words / total sentences),12.381317209595462
+Mean of per-comment words/sentence,14.914376754717209

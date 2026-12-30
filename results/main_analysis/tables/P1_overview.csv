@@ -1,0 +1,14 @@
+metric,value
+Sheets in workbook,1
+Records (rows),31604
+Attributes (columns),7
+Unique comments (exact text),31604
+Unique identifiers,31604
+Exact duplicate records (all columns),0
+Duplicate comment texts (exact),0
+Duplicate comment texts (case/whitespace-normalised),0
+Duplicate identifiers,0
+Empty or whitespace-only comments,0
+Total missing cells,0
+Overall completeness (%),100.0
+comment_id contiguous 1..N,True

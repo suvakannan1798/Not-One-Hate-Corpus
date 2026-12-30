@@ -1,0 +1,21 @@
+flag,comments,pct
+Leading/trailing whitespace,13,0.04113403366662448
+Consecutive spaces,1,0.0031641564358941905
+Tabs/newlines/control chars,6,0.018984938615365144
+URLs,1,0.0031641564358941905
+@mentions,543,1.7181369446905455
+#hashtags,3375,10.679027971142894
+Emoji,2394,7.574990507530693
+Emoticons (e.g. :) :( <3),47,0.14871535248702697
+HTML entities,0,0.0
+HTML-like tags/fragments,1,0.0031641564358941905
+Non-ASCII characters,5071,16.04543728641944
+Typographic quotes/dashes (’ “ ” – —),2486,7.8660928996329575
+"Possible mojibake (Ã, â€, Â, �)",1,0.0031641564358941905
+"Repeated punctuation (!!, ??, ..)",9096,28.78116694089356
+Elongated characters (3+ repeats),1455,4.603847614226047
+Letter-digit mixed tokens (leet/obfuscation),2738,8.663460321478293
+"Symbol-obfuscated tokens (e.g. f*ck, sh!t)",320,1.012530059486141
+"ALL-CAPS words (>=3 letters, >=1)",5072,16.048601442855336
+Contains digits,5845,18.494494367801543
+Starts with quotation mark,497,1.5725857486394128
