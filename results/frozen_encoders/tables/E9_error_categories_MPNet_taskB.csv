@@ -1,0 +1,10 @@
+category_no,category,count_of_100
+1,Quoted hate condemned (supportive/counter-speech),10
+2,Sarcasm or irony,2
+3,Reclaimed term (in-group use),1
+4,Religious or moral framing without insults,4
+5,"Implicit stereotype, no hostile vocabulary",14
+6,Ambiguous without thread context,7
+7,Obfuscated spelling of a slur,1
+8,Hostile comment with garbled/noisy phrasing,12
+9,Confusion between neighbouring non-hostile labels,49

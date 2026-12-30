@@ -1,0 +1,5 @@
+model,cs_pred_as_hate,cs_total,hate_pred_as_cs,hate_total,cs_hate_with_slur,cs_with_slur,cs_hate_without_slur,cs_without_slur,cs_precision,cs_recall
+TF-IDF + linear SVM,34,403,10,1423,7,58,27,345,,
+all-MiniLM-L6-v2,39,403,129,1423,5,58,34,345,0.642,0.809
+bge-small-en-v1.5,33,403,111,1423,4,58,29,345,0.685,0.851
+all-mpnet-base-v2,26,403,72,1423,6,58,20,345,0.759,0.868

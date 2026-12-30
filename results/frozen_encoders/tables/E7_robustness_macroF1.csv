@@ -1,0 +1,9 @@
+model,task,original,slurs_masked,spelling_normalized,mask_ci_low,mask_ci_high,norm_ci_low,norm_ci_high,delta_mask,delta_norm,n_test_changed_by_masking
+TF-IDF + linear SVM,A,0.943,0.936,0.931,,,,,,,
+TF-IDF + linear SVM,B,0.933,0.926,0.92,,,,,,,
+all-MiniLM-L6-v2,A,0.838,0.838,0.835,0.825,0.852,0.822,0.849,0.0,-0.003,429.0
+all-MiniLM-L6-v2,B,0.802,0.798,0.799,0.783,0.814,0.783,0.815,-0.004,-0.003,429.0
+bge-small-en-v1.5,A,0.869,0.87,0.872,0.859,0.881,0.859,0.883,0.001,0.003,429.0
+bge-small-en-v1.5,B,0.848,0.843,0.848,0.829,0.857,0.834,0.861,-0.005,0.0,429.0
+all-mpnet-base-v2,A,0.896,0.884,0.894,0.872,0.896,0.883,0.905,-0.012,-0.002,429.0
+all-mpnet-base-v2,B,0.871,0.844,0.874,0.83,0.858,0.86,0.886,-0.027,0.003,429.0

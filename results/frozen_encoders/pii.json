@@ -1,0 +1,198 @@
+{
+ "email": 1,
+ "email_examples": [
+  "f@gs..."
+ ],
+ "url": 0,
+ "url_placeholder": 0,
+ "user_placeholder": 541,
+ "other_at_handle": 2,
+ "other_at_handle_examples": [
+  "@1234",
+  "@USERs"
+ ],
+ "phone": 0,
+ "ip": 0,
+ "street_address": 2,
+ "street_address_examples": [
+  "40 min drive",
+  "40 min drive"
+ ],
+ "ner_entity_mentions": {
+  "GPE": 871,
+  "PERSON": 5171,
+  "ORG": 3676,
+  "LOC": 79,
+  "FAC": 20
+ },
+ "ner_comments_with": {
+  "PERSON": 4596,
+  "GPE": 846,
+  "ORG": 3349,
+  "LOC": 79,
+  "FAC": 20
+ },
+ "person_distinct": 2066,
+ "person_top40": [
+  [
+   "kno",
+   594
+  ],
+  [
+   "lik",
+   224
+  ],
+  [
+   "nohomo",
+   140
+  ],
+  [
+   "lgbt",
+   116
+  ],
+  [
+   "god",
+   112
+  ],
+  [
+   "kinda",
+   89
+  ],
+  [
+   "lgbtqp+",
+   79
+  ],
+  [
+   "steve",
+   75
+  ],
+  [
+   "gayagenda",
+   69
+  ],
+  [
+   "adam",
+   68
+  ],
+  [
+   "lgbtqp",
+   57
+  ],
+  [
+   "tranny",
+   52
+  ],
+  [
+   "lgbtq",
+   50
+  ],
+  [
+   "pride",
+   27
+  ],
+  [
+   "kys",
+   27
+  ],
+  [
+   "tim",
+   26
+  ],
+  [
+   "gym buddy",
+   25
+  ],
+  [
+   "wierd",
+   24
+  ],
+  [
+   "ya",
+   24
+  ],
+  [
+   "fake bi",
+   24
+  ],
+  [
+   "lesbian",
+   24
+  ],
+  [
+   "trans",
+   22
+  ],
+  [
+   "greedybi",
+   21
+  ],
+  [
+   "landlord",
+   21
+  ],
+  [
+   "lik ok",
+   20
+  ],
+  [
+   "trans joy",
+   20
+  ],
+  [
+   "devs",
+   20
+  ],
+  [
+   "killalltrannies",
+   20
+  ],
+  [
+   "\ud83e\udd14",
+   20
+  ],
+  [
+   "emoji",
+   19
+  ],
+  [
+   "lik y",
+   19
+  ],
+  [
+   "eve",
+   18
+  ],
+  [
+   "bi ppl",
+   18
+  ],
+  [
+   "gender",
+   18
+  ],
+  [
+   "rainbow agenda",
+   17
+  ],
+  [
+   "lik i",
+   17
+  ],
+  [
+   "transrights",
+   16
+  ],
+  [
+   "tr4nny",
+   15
+  ],
+  [
+   "jesus",
+   15
+  ],
+  [
+   "whyyy",
+   14
+  ]
+ ]
+}

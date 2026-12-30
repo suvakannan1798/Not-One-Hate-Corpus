@@ -1,0 +1,314 @@
+{
+ "tag": "all-MiniLM-L6-v2",
+ "A": {
+  "C": 3,
+  "dev_macroF1": 0.837,
+  "macroF1": 0.838,
+  "ci": [
+   0.824,
+   0.851
+  ],
+  "acc": 0.85,
+  "diff_vs_svm": -0.105,
+  "diff_ci": [
+   -0.118,
+   -0.092
+  ],
+  "p_le0": 1.0,
+  "mask": 0.838,
+  "norm": 0.835,
+  "mask_ci": [
+   0.825,
+   0.852
+  ],
+  "norm_ci": [
+   0.822,
+   0.849
+  ]
+ },
+ "B": {
+  "C": 30,
+  "dev_macroF1": 0.813,
+  "macroF1": 0.802,
+  "ci": [
+   0.787,
+   0.817
+  ],
+  "acc": 0.834,
+  "diff_vs_svm": -0.131,
+  "diff_ci": [
+   -0.147,
+   -0.115
+  ],
+  "p_le0": 1.0,
+  "mask": 0.798,
+  "norm": 0.799,
+  "mask_ci": [
+   0.783,
+   0.814
+  ],
+  "norm_ci": [
+   0.783,
+   0.815
+  ]
+ },
+ "C": {
+  "C": 100,
+  "dev_macroF1": 0.493,
+  "macroF1": 0.585,
+  "ci": [
+   0.571,
+   0.598
+  ],
+  "microF1": 0.62,
+  "hamming": 0.066,
+  "diff_vs_svm": -0.165,
+  "diff_ci": [
+   -0.182,
+   -0.15
+  ],
+  "p_le0": 1.0,
+  "perlabel": {
+   "ADVOCACY_ALLYSHIP": {
+    "precision": 0.599,
+    "recall": 0.663,
+    "f1": 0.629,
+    "support": 255
+   },
+   "CELEBRATION_PRAISE": {
+    "precision": 0.489,
+    "recall": 0.63,
+    "f1": 0.55,
+    "support": 135
+   },
+   "CHALLENGE_REBUT": {
+    "precision": 0.437,
+    "recall": 0.585,
+    "f1": 0.5,
+    "support": 260
+   },
+   "CONDEMN_REPORT": {
+    "precision": 0.536,
+    "recall": 0.578,
+    "f1": 0.557,
+    "support": 102
+   },
+   "CONTEMPT_RIDICULE": {
+    "precision": 0.457,
+    "recall": 0.795,
+    "f1": 0.58,
+    "support": 556
+   },
+   "DEFEND_TARGET": {
+    "precision": 0.184,
+    "recall": 0.683,
+    "f1": 0.29,
+    "support": 41
+   },
+   "DEHUMANIZATION": {
+    "precision": 0.204,
+    "recall": 0.516,
+    "f1": 0.292,
+    "support": 62
+   },
+   "ENCOURAGEMENT_COMFORT": {
+    "precision": 0.659,
+    "recall": 0.561,
+    "f1": 0.606,
+    "support": 155
+   },
+   "ENDANGERMENT_NARRATIVE": {
+    "precision": 0.72,
+    "recall": 0.644,
+    "f1": 0.68,
+    "support": 216
+   },
+   "EXCLUSION_RIGHTS_DENIAL": {
+    "precision": 0.552,
+    "recall": 0.421,
+    "f1": 0.478,
+    "support": 190
+   },
+   "IDENTITY_DENIAL": {
+    "precision": 0.594,
+    "recall": 0.778,
+    "f1": 0.674,
+    "support": 446
+   },
+   "INFORMATION_EXPLANATION": {
+    "precision": 0.643,
+    "recall": 0.849,
+    "f1": 0.732,
+    "support": 159
+   },
+   "MORAL_RELIGIOUS_CONDEMNATION": {
+    "precision": 0.538,
+    "recall": 0.664,
+    "f1": 0.594,
+    "support": 223
+   },
+   "NEGATIVE_STEREOTYPE": {
+    "precision": 0.64,
+    "recall": 0.732,
+    "f1": 0.683,
+    "support": 622
+   },
+   "OPINION_OR_EXPERIENCE": {
+    "precision": 0.554,
+    "recall": 0.682,
+    "f1": 0.612,
+    "support": 374
+   },
+   "PATHOLOGIZATION": {
+    "precision": 0.561,
+    "recall": 0.534,
+    "f1": 0.547,
+    "support": 103
+   },
+   "SINCERE_QUESTION": {
+    "precision": 0.846,
+    "recall": 0.77,
+    "f1": 0.807,
+    "support": 257
+   },
+   "SLUR_DEROGATORY_TERM": {
+    "precision": 0.713,
+    "recall": 0.764,
+    "f1": 0.737,
+    "support": 423
+   },
+   "THREAT_VIOLENCE": {
+    "precision": 0.462,
+    "recall": 0.742,
+    "f1": 0.57,
+    "support": 66
+   }
+  }
+ },
+ "D": {
+  "C": 100,
+  "dev_macroF1": 0.783,
+  "macroF1": 0.82,
+  "ci": [
+   0.802,
+   0.835
+  ],
+  "microF1": 0.866,
+  "hamming": 0.039,
+  "diff_vs_svm": -0.068,
+  "diff_ci": [
+   -0.087,
+   -0.051
+  ],
+  "p_le0": 1.0,
+  "perlabel": {
+   "BISEXUAL": {
+    "precision": 0.954,
+    "recall": 0.969,
+    "f1": 0.961,
+    "support": 512
+   },
+   "GAY_LESBIAN": {
+    "precision": 0.831,
+    "recall": 0.856,
+    "f1": 0.843,
+    "support": 736
+   },
+   "LGBTQ_GENERAL": {
+    "precision": 0.857,
+    "recall": 0.848,
+    "f1": 0.852,
+    "support": 862
+   },
+   "NONBINARY_GENDER_DIVERSE": {
+    "precision": 0.866,
+    "recall": 0.796,
+    "f1": 0.83,
+    "support": 309
+   },
+   "OTHER_SOGIESC": {
+    "precision": 0.76,
+    "recall": 0.849,
+    "f1": 0.802,
+    "support": 93
+   },
+   "TRANSGENDER": {
+    "precision": 0.936,
+    "recall": 0.905,
+    "f1": 0.92,
+    "support": 599
+   },
+   "UNCLEAR_TARGET": {
+    "precision": 0.537,
+    "recall": 0.523,
+    "f1": 0.53,
+    "support": 111
+   }
+  }
+ },
+ "n_masked": 429,
+ "swap": {
+  "original": 4.5,
+  "gay": 6.7,
+  "trans": 6.5,
+  "bi": 3.3,
+  "lesbian": 3.3,
+  "nonbinary": 4.5
+ },
+ "cmB": [
+  [
+   1244,
+   15,
+   35,
+   129
+  ],
+  [
+   7,
+   631,
+   125,
+   27
+  ],
+  [
+   13,
+   71,
+   435,
+   26
+  ],
+  [
+   39,
+   21,
+   17,
+   326
+  ]
+ ],
+ "perclassB": {
+  "HATE": {
+   "f1": 0.913
+  },
+  "NEUTRAL": {
+   "f1": 0.826
+  },
+  "SUPPORTIVE": {
+   "f1": 0.752
+  },
+  "COUNTER_SPEECH": {
+   "f1": 0.716
+  }
+ },
+ "cs_pr": [
+  0.642,
+  0.809
+ ],
+ "cs_hate_with_slur": [
+  5,
+  58
+ ],
+ "cs_hate_without": [
+  34,
+  345
+ ],
+ "hate_to_cs": [
+  129,
+  1423
+ ]
+}
